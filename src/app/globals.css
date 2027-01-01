@@ -57,3 +57,27 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}
 @media(max-width:900px){.world-list{gap:38px 18px}.world-card:nth-child(even){transform:none}.world-card:nth-child(even):hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}.studio-stats{margin-top:45px}}
 @media(max-width:600px){.showcase-card .world-image{height:245px}.world-list{gap:30px}.studio-stats{gap:10px;margin-top:38px}.studio-stats span{font-size:7px;letter-spacing:.1em}.showcase-card{transform:none!important;filter:none}.showcase-card:hover{transform:none!important}.image-scan{display:none}.global-grain{opacity:.025}.world-map .button{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.showcase-card,.button,.contact-links>a,.contact-links>button{transition:none}.global-progress{display:none}}
+
+/* Dedicated ad space stays separate from navigation and application buttons. */
+.sponsor-slot,.sponsor-unit{display:grid;justify-items:center;min-width:0}
+.sponsor-unit{gap:10px;align-content:center}
+.sponsor-label,.sponsor-link{font:600 10px/1.4 'DM Sans',Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.sponsor-unit iframe{display:block;border:0;background:transparent}
+.sponsor-leaderboard .sponsor-unit{padding-block:28px}
+.sponsor-gallery{margin-inline:-10vw}
+.sponsor-gallery .sponsor-unit{margin:115px 0 50px}
+.sponsor-native{width:90%;max-width:1280px;margin:0 auto 72px;text-align:center;overflow-wrap:anywhere}
+.sponsor-native .sponsor-label{display:block;margin-bottom:14px}
+.sponsor-rail{display:none}
+.sponsor-link{display:inline-flex;align-items:center;min-height:44px}
+.sponsor-link:hover{color:var(--accent)}
+@media(max-width:900px){
+  .sponsor-gallery{margin-inline:-7vw}
+  .sponsor-gallery .sponsor-unit{margin:40px 0}
+}
+@media(min-width:1100px){
+  .journey-layout{display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:4vw;align-items:center}
+  .sponsor-rail{display:grid}
+  .journey-layout .journey-head{flex-wrap:wrap;gap:0 30px}
+  .journey-layout .journey-head p{margin-bottom:35px}
+}
