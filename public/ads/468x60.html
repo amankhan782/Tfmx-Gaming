@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Advertisement 468x60</title>
+  <style>body{margin:0;overflow:hidden;line-height:0}iframe{border:0}</style>
+</head>
+<body>
+  <script>
+    window.atOptions = {
+      'key': 'c1c676de853e17fed4b44f5271bc539e',
+      'format': 'iframe',
+      'height': 60,
+      'width': 468,
+      'params': {}
+    };
+    window.addEventListener('error', function (event) {
+      if (event.target && event.target.id === 'banner-script') {
+        parent.postMessage('tfmx-banner-error', '*');
+      }
+    }, true);
+  </script>
+  <script id="banner-script" data-cfasync="false" src="https://bellnewyork.org/22/c1c676de853e17fed4b44f5271bc539e"></script>
+</body>
+</html>
